@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ001.md … XZ053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-xunzi/book.html
-- 版本：v0.1.18；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.19；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -57,7 +57,8 @@
 - XZ015 卷三·议兵— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ015.md
 - XZ016 卷三·强国— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ016.md
 
-### 卷四（2 章）
+### 卷四（3 章）
 
 - XZ017 卷四·天论— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ017.md
 - XZ018 卷四·正论— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ018.md
+- XZ019 卷四·礼论— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ019.md
