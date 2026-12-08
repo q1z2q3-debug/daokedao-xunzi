@@ -19,12 +19,12 @@ CARD = '#FBF8F1'
 ARROW = '#C9BFAC'
 
 
-def fig(cid, slug, title, lead, boxes3, listtitle, lines, box2, note, quote, mark):
+def fig(cid, slug, title, lead, boxes3, listtitle, lines, box2, note, quote, mark, kind="义理图"):
     o = ['<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">',
          '  <rect width="760" height="540" fill="%s"/>' % PAPER,
          '  <rect x="18" y="16" width="724" height="508" fill="none" stroke="%s" stroke-width="1"/>' % LINE,
          '',
-         '  <text x="44" y="52" font-size="12" fill="%s" letter-spacing="3">图二 · 义理图</text>' % BROWN,
+         '  <text x="44" y="52" font-size="12" fill="%s" letter-spacing="3">图二 · %s</text>' % (BROWN, kind),
          '  <text x="44" y="82" font-size="21" fill="%s" letter-spacing="1.5">%s</text>' % (INK, title),
          '  <line x1="44" y1="96" x2="716" y2="96" stroke="%s"/>' % LINE,
          '  <text x="44" y="119" font-size="13" fill="%s">%s</text>' % (GREY, lead)]
