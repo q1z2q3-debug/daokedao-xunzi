@@ -27,13 +27,14 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ001.md … XZ053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-xunzi/book.html
-- 版本：v0.1.3；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.4；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
 
-### 卷一（3 章）
+### 卷一（4 章）
 
 - XZ001 卷一·劝学— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ001.md
 - XZ002 卷一·修身— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ002.md
 - XZ003 卷一·不苟— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ003.md
+- XZ004 卷一·荣辱— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ004.md
