@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之荀子",
- "version": "0.1.2",
- "count": 2,
+ "version": "0.1.3",
+ "count": 3,
  "total": 32,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/FULL.md",
- "full_bytes": 35435,
- "section_total": 28,
+ "full_bytes": 53138,
+ "section_total": 42,
  "sections": [
   "章旨",
   "原文",
@@ -25,7 +25,7 @@
   "少年读"
  ],
  "pian": {
-  "卷一": 2
+  "卷一": 3
  },
  "chapters": [
   {
@@ -243,6 +243,115 @@
      "title": "少年读",
      "start": 35192,
      "end": 35435
+    }
+   ]
+  },
+  {
+   "id": "XZ003",
+   "slug": "xz003",
+   "pian": "卷一",
+   "pian_no": 1,
+   "zhang_no": 3,
+   "title": "卷一·不苟",
+   "section_count": 14,
+   "题目": "",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ003.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ003.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-xunzi/ch/xz003.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/docs/ch/xz003.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-xunzi/fig/xz003a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/docs/fig/xz003a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-xunzi/assets/fig/xz003b-wei-qi-dang-zhi-wei-gui.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/assets/fig/xz003b-wei-qi-dang-zhi-wei-gui.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 35435,
+   "full_end": 53138,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 35462,
+     "end": 37229
+    },
+    {
+     "no": "二",
+     "title": "原文（选录）",
+     "start": 37229,
+     "end": 38360
+    },
+    {
+     "no": "三",
+     "title": "校勘与句读",
+     "start": 38360,
+     "end": 40885
+    },
+    {
+     "no": "四",
+     "title": "字义",
+     "start": 40885,
+     "end": 41466
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 41466,
+     "end": 42719
+    },
+    {
+     "no": "六",
+     "title": "篇旨与结构",
+     "start": 42719,
+     "end": 44025
+    },
+    {
+     "no": "七",
+     "title": "义理四论与反证",
+     "start": 44025,
+     "end": 46672
+    },
+    {
+     "no": "八",
+     "title": "荀学之辨",
+     "start": 46672,
+     "end": 47918
+    },
+    {
+     "no": "九",
+     "title": "名物与制度",
+     "start": 47918,
+     "end": 48546
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 48546,
+     "end": 50645
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 50645,
+     "end": 51112
+    },
+    {
+     "no": "十二",
+     "title": "真伪与晚出",
+     "start": 51112,
+     "end": 52493
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 52493,
+     "end": 52925
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 52925,
+     "end": 53138
     }
    ]
   }
