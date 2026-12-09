@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ001.md … XZ053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-xunzi/book.html
-- 版本：v0.1.25；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.26；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -71,6 +71,7 @@
 - XZ023 卷五·性恶— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ023.md
 - XZ024 卷五·君子— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ024.md
 
-### 卷六（1 章）
+### 卷六（2 章）
 
 - XZ025 卷六·成相— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ025.md
+- XZ026 卷六·赋— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-xunzi/main/book/ascii/XZ026.md
