@@ -6,6 +6,9 @@
 - 天下不治孙卿不遇时也
 - 全书三十二格毕
 - 故事图 v2 版式：导读格＋分幕（含对白与史源）＋时间线＋余波＋读法。
+- **APK 出包（v0.1.32，versionCode 1032）**：zero 权限 WebView 阅读器，assets 内嵌 32 章页＋32 图＋宋体子集；Release 资产 `daokedao-xunzi-v0.1.32.apk`（2.2 MB，签名证书 AB46BEAD）。
+- 新增**全本离线单文件** `dist/道可道之荀子-v0.1.32-全本离线.html`（38 节＝32 格＋6 卷末小结，零外链），同附 Release。
+- 站点补齐 `icon-192/512`、`apple-touch-icon`、`og.png`；页头「孙子兵法」误串与「道可道之zuozhuan」图标绝对链一并修正。
 
 ## v0.1.31 — 哀公（XZ031）
 

@@ -13,6 +13,8 @@
 
 - 站点：https://q1z2q3-debug.github.io/daokedao-xunzi/
 - 卷本页：https://q1z2q3-debug.github.io/daokedao-xunzi/book.html
+- 安卓安装包：https://q1z2q3-debug.github.io/daokedao-xunzi/dl/daokedao-xunzi-v0.1.32.apk （2.2 MB，零权限、断网可读；校验 `docs/dl/SHA256SUMS.txt`）
+- 全本离线单文件：https://github.com/q1z2q3-debug/daokedao-xunzi/releases/download/apk-v0.1.32/daokedao-xunzi-v0.1.32-full.html
 - 体例：[`book/体例.md`](book/体例.md)
 
 每格十四节：章旨、原文、校勘与句读、字义、今译、篇旨与结构、义理四论与反证、荀学之辨、名物与制度、时代之问、跨典、真伪与晚出、双卡、少年读。
